@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.Core", "SageTIMSIntegration.Core\SageTIMSIntegration.Core.csproj", "{60A3FCFD-8386-4D72-B838-FE139AA21C12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.Infrastructure", "SageTIMSIntegration.Infrastructure\SageTIMSIntegration.Infrastructure.csproj", "{B625DF17-2E9F-43BD-8843-528929DF2197}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.Service", "SageTIMSIntegration.Service\SageTIMSIntegration.Service.csproj", "{E5AFCAB3-427F-49BD-8E71-2F852A9752F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.API", "SageTIMSIntegration.API\SageTIMSIntegration.API.csproj", "{A81F5C19-A486-42BA-A824-8C71A445BD32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.UnitTests", "SageTIMSIntegration.UnitTests\SageTIMSIntegration.UnitTests.csproj", "{A0BC73FB-AB49-4E08-BD0D-C7023B74CFF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SageTIMSIntegration.IntegrationTests", "SageTIMSIntegration.IntegrationTests\SageTIMSIntegration.IntegrationTests.csproj", "{B268BDA9-FA59-4A18-809B-6D616706E1B7}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SETUP", "SETUP\SETUP.vdproj", "{7AF09A85-228B-440D-93EB-BBFEA5AE4ACF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60A3FCFD-8386-4D72-B838-FE139AA21C12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60A3FCFD-8386-4D72-B838-FE139AA21C12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60A3FCFD-8386-4D72-B838-FE139AA21C12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60A3FCFD-8386-4D72-B838-FE139AA21C12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B625DF17-2E9F-43BD-8843-528929DF2197}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B625DF17-2E9F-43BD-8843-528929DF2197}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B625DF17-2E9F-43BD-8843-528929DF2197}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B625DF17-2E9F-43BD-8843-528929DF2197}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5AFCAB3-427F-49BD-8E71-2F852A9752F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5AFCAB3-427F-49BD-8E71-2F852A9752F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5AFCAB3-427F-49BD-8E71-2F852A9752F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5AFCAB3-427F-49BD-8E71-2F852A9752F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A81F5C19-A486-42BA-A824-8C71A445BD32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A81F5C19-A486-42BA-A824-8C71A445BD32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A81F5C19-A486-42BA-A824-8C71A445BD32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A81F5C19-A486-42BA-A824-8C71A445BD32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0BC73FB-AB49-4E08-BD0D-C7023B74CFF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0BC73FB-AB49-4E08-BD0D-C7023B74CFF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0BC73FB-AB49-4E08-BD0D-C7023B74CFF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B268BDA9-FA59-4A18-809B-6D616706E1B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B268BDA9-FA59-4A18-809B-6D616706E1B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B268BDA9-FA59-4A18-809B-6D616706E1B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B268BDA9-FA59-4A18-809B-6D616706E1B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AF09A85-228B-440D-93EB-BBFEA5AE4ACF}.Debug|Any CPU.ActiveCfg = Debug
+		{7AF09A85-228B-440D-93EB-BBFEA5AE4ACF}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

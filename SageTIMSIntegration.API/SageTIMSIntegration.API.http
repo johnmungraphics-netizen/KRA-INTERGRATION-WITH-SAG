@@ -1,0 +1,6 @@
+@SageTIMSIntegration.API_HostAddress = http://localhost:5032
+
+GET {{SageTIMSIntegration.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
